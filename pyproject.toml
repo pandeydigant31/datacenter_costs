@@ -1,0 +1,18 @@
+[project]
+name = "datacenter-costs"
+version = "0.1.0"
+description = "Data Center Capital Cost Calculator — an open, educational replica of the Schneider Electric tool"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.30",
+    "plotly>=5.18",
+    "pandas>=2.0",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
